@@ -1,0 +1,13 @@
+[package]
+name = "tinycache"
+version = "0.1.0"
+edition = "2021"
+authors = ["<you>"]
+description = "A tiny in-memory cache library to get started"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "tinycache"
+path = "src/lib.rs"
+
+[dependencies]

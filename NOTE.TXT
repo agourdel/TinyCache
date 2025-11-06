@@ -1,0 +1,6 @@
+Rappels et commandes utiles pour le développement de `tinycache`
+
+Run Benchmarks (/src/bin/) :
+
+build : cargo build --bin $name_file -q
+run : cargo run --release --bin $name_file

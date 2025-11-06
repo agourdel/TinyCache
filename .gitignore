@@ -1,0 +1,7 @@
+target/
+**/*.rs.bk
+**/*~
+Cargo.lock
+benchmarks/fast/*
+benchmarks/naive/*
+benchmarks/small/*
